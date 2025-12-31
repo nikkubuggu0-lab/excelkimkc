@@ -1,0 +1,8 @@
+streamlit
+pandas
+openpyxl
+bcrypt
+plotly
+Pillow
+scikit-learn
+reportlab
